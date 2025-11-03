@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Policía de La Pampa - UR IV</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo.png" alt="Logo Policía" width="40" class="me-2">
+      Policía de La Pampa - Unidad Regional IV
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        <li class="nav-item"><a class="nav-link" href="participacion.html">Participación</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Banner animado -->
+<div class="ticker bg-warning text-dark py-2 mt-5">
+  <div class="ticker-text">
+    <span>📢 Novedades – Operativos – Prevención – Comunidad – Seguridad Ciudadana – Participación 📢</span>
+  </div>
+</div>
+
+<!-- Hero con carrusel -->
+<header class="hero-carousel position-relative text-white text-center">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/1.jpg" class="d-block w-100 hero-img" alt="Imagen 1">
+      </div>
+      <div class="carousel-item">
+        <img src="img/2.jpg" class="d-block w-100 hero-img" alt="Imagen 2">
+      </div>
+      <div class="carousel-item">
+        <img src="img/3.jpg" class="d-block w-100 hero-img" alt="Imagen 3">
+      </div>
+      <div class="carousel-item">
+        <img src="img/4.jpg" class="d-block w-100 hero-img" alt="Imagen 4">
+      </div>
+      <div class="carousel-item">
+        <img src="img/5.jpg" class="d-block w-100 hero-img" alt="Imagen 5">
+      </div>
+    </div>
+  </div>
+
+  <!-- Capa translúcida y texto -->
+  <div class="overlay d-flex flex-column align-items-center justify-content-center">
+    <h1 class="display-5 fw-bold">La información es primordial para tu seguridad</h1>
+    <p class="lead">Unidad Regional IV - Policía de La Pampa</p>
+    <a href="noticias.html" class="btn btn-outline-light mt-3">Ver Noticias</a>
+  </div>
+</header>
+
+<!-- Quiénes Somos -->
+<section class="py-5 bg-light" id="quienes-somos">
+  <div class="container" data-aos="fade-right">
+    <h2 class="text-center text-primary mb-4">Quiénes Somos</h2>
+    <p class="text-center text-dark">
+      Somos el medio informativo de la Policía de La Pampa, ámbito Unidad Regional IV. 
+      Te llevamos la información correcta de hechos que te interesan y preocupan. 
+      ¡La información es primordial para tu seguridad!
+    </p>
+  </div>
+</section>
+
+<!-- Lema -->
+<div class="bg-warning text-center text-dark py-3 fw-bold">
+  ¡La seguridad la hacemos entre todas y todos!
+</div>
+
+<!-- Noticias -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center text-primary mb-4">La Policía te informa</h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Operativo de Control</h5>
+            <p class="card-text">Se realizaron controles vehiculares preventivos en distintos puntos de la zona oeste.</p>
+            <a href="noticias.html" class="btn btn-primary">Leer más</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Campaña de Prevención</h5>
+            <p class="card-text">Nueva campaña de concientización sobre el uso responsable de redes sociales.</p>
+            <a href="noticias.html" class="btn btn-primary">Leer más</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Reconocimiento Institucional</h5>
+            <p class="card-text">Se entregaron distinciones a personal destacado de la fuerza.</p>
+            <a href="noticias.html" class="btn btn-primary">Leer más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary text-white text-center py-4">
+  <p class="mb-1 fw-bold">Policía de La Pampa - Unidad Regional IV</p>
+  <p class="mb-0">General Pico 662, 25 de Mayo, La Pampa | Tel: 299-5977010 / 4948021</p>
+  <p class="mb-0">Email: <a href="mailto:infour4lapampa@outlook.com" class="text-white">infour4lapampa@outlook.com</a></p>
+  <div class="mt-3">
+    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+  </div>
+  <div class="creditos mt-3">
+    <small>Diseñado por <span>Walter Díaz</span></small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

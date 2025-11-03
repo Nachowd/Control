@@ -1,0 +1,118 @@
+body {
+  background-color: #002d62;
+  color: white;
+  font-family: 'Open Sans', sans-serif;
+  padding-top: 70px;
+}
+.hero {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+  height: 80vh;
+}
+.btn-primary {
+  background-color: #f7c948;
+  border: none;
+  color: #002d62;
+}
+.btn-primary:hover {
+  background-color: #ffdb5e;
+  color: #001a3a;
+}
+.bg-light { background-color: #f4f4f4 !important; }
+.text-primary { color: #002d62 !important; }
+.ticker { overflow: hidden; position: relative; }
+.ticker-text {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll 15s linear infinite;
+}
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+
+.hero-small {
+  background-color: #002d62;
+  height: 50vh;
+}
+
+.icon-participacion {
+  font-size: 3rem;
+  color: #f7c948;
+  transition: transform 0.3s ease;
+}
+.icon-participacion:hover {
+  transform: scale(1.2);
+}
+
+
+form .form-control:focus {
+  border-color: #f7c948;
+  box-shadow: 0 0 5px rgba(247, 201, 72, 0.5);
+}
+iframe {
+  border-radius: 8px;
+}
+
+/* --- HERO CARRUSEL FINAL FUNCIONAL --- */
+.hero-carousel {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+/* Las imágenes se muestran correctamente */
+.hero-carousel .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(2px) brightness(70%);
+}
+
+/* Overlay azul translúcido */
+.hero-carousel .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 45, 98, 0.4);
+  z-index: 2;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Asegura que el texto esté arriba del fondo */
+.hero-carousel h1,
+.hero-carousel p,
+.hero-carousel a {
+  position: relative;
+  z-index: 3;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+  .hero-carousel {
+    height: 60vh;
+  }
+  .hero-carousel .overlay h1 {
+    font-size: 1.8rem;
+  }
+}
+/* --- SELLO PERSONAL --- */
+.creditos {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+.creditos span {
+  font-weight: 600;
+  color: #f7c948; /* amarillo institucional */
+}
+
+.creditos:hover {
+  opacity: 1;
+  transform: scale(1.02);
+  transition: all 0.3s ease-in-out;
+}
